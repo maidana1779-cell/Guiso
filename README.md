@@ -1,6 +1,6 @@
 # 귀소
 
-**[🎮 Windows 베타 다운로드 · ZIP 1.66GB](https://github.com/maidana1779-cell/Guiso/releases/download/v0.1.2/Guiso-Windows-v0.1.2.zip)**
+**[🎮 Windows 베타 다운로드 · ZIP 1.65GB](https://github.com/maidana1779-cell/Guiso/releases/download/v0.1.3/Guiso-Windows-v0.1.3.zip)**
 
 현재 베타는 혼자 하기만 지원합니다.
 
@@ -24,6 +24,14 @@
 | 태블릿 앞에서 `E` | 태블릿 열기 |
 | 태블릿 사용 중 `Esc` | 태블릿 내려놓기 |
 | `Esc` | 메뉴 열기 / 닫기 |
+| 찻상에서 마우스 오른쪽 버튼을 누른 채 드래그 | 둘러보기 |
+| 찻상에서 `Tab` | 전체 보기 / 가까이 보기 전환 |
+| 찻잎을 넣은 뒤 포트 클릭 또는 `F` | 물 붓기 |
+| 다기를 고른 뒤 `Space` | 자동으로 차 또는 커피 내리기 |
+| 찻상에서 `E` 또는 `Esc` | 일어나기 |
+| 체스판 앞에서 `E` | 컴퓨터와 체스 두기 (플레이어는 백) |
+| 체스에서 흰 말 클릭 후 점이 표시된 칸 클릭 | 말 옮기기 |
+| 체스에서 `Z` / `E` | 무르기 / 일어나기 |
 
 ## 📦 설치
 
