@@ -1,8 +1,8 @@
 # 귀소
 
-[Windows 베타 다운로드](https://github.com/maidana1779-cell/Guiso/releases/latest)
+[Windows 베타 다운로드](https://github.com/maidana1779-cell/Guiso/releases/download/v0.1.2/Guiso-Windows-v0.1.2.zip)
 
-1. 최신 릴리스에서 `Guiso-Windows-`로 시작하는 ZIP 하나만 받으세요.
+1. 위 링크에서 게임 ZIP을 받으세요.
 2. 새 폴더에 압축을 모두 풀고 `GuisoStart.exe`를 실행하세요.
 3. 태블릿을 처음 사용할 때 추가 설치를 선택할 수 있습니다. 다운로드 약 164MB, 설치 약 382MB가 필요합니다.
 
