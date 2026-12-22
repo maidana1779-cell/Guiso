@@ -1,6 +1,6 @@
 # 귀소
 
-**[🎮 Windows 베타 다운로드 · ZIP 1.65GB](https://github.com/maidana1779-cell/Guiso/releases/download/v0.1.5/Guiso-Windows-v0.1.5.zip)**
+**[🎮 Windows 베타 다운로드 · ZIP 1.65GB](https://github.com/maidana1779-cell/Guiso/releases/download/v0.1.6/Guiso-Windows-v0.1.6.zip)**
 
 현재 베타는 혼자 하기만 지원합니다.
 
